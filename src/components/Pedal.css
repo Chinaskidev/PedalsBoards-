@@ -1,0 +1,57 @@
+/* Pedal Styles */
+.pedal {
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    border: 4px solid rgba(0, 0, 0, 0.2);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    width: 150px;
+}
+
+.pedal h2 {
+    margin: 0;
+    font-size: 1rem;
+    text-align: center;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 10px;
+    width: 100%;
+}
+
+.pedal .controls {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.pedal.active .led {
+    background: #f00;
+    box-shadow: 0 0 10px #f00;
+}
+
+.led {
+    width: 15px;
+    height: 15px;
+    background: #333;
+    border-radius: 50%;
+    border: 2px solid #000;
+}
+
+.footswitch {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(#b0b0b0, #606060);
+    border-radius: 50%;
+    border: 4px solid #555;
+    cursor: pointer;
+    transition: all 0.1s;
+}
+
+.footswitch:active {
+    transform: translateY(2px);
+    background: linear-gradient(#606060, #b0b0b0);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
